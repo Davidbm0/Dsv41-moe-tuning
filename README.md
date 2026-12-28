@@ -1,4 +1,7 @@
-# dsv41-moe-tuning — tuning a 763B MoE on one RTX 5080 (16 GB VRAM, 96 GB DDR5)
+﻿# dsv41-moe-tuning — tuning a 763B MoE on one RTX 5080 (16 GB VRAM, 96 GB DDR5)
+
+![DeepSeek V4.1-Flash MoE Decode and Prefill Tuning on RTX 5080](assets/dsv41_moe_tuning_summary.png)
+
 
 Benchmark scripts + measured results for running **DeepSeek V4.1-Flash** (1017B-class MoE,
 GSQ-RCO quantization) through a llama.cpp fork with a **GPU expert cache**, on a desktop
